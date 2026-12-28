@@ -1,0 +1,1520 @@
+{
+  "command": [
+    "revision_code/representation_ablation.py"
+  ],
+  "python": "3.14.10 (main, Nov  9 2026, 00:00:00) [GCC 16.2.1 20261029 (Red Hat 16.2.1-3)]",
+  "platform": "Linux-7.3.6-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "numpy": "2.5.3",
+  "cpu": 14,
+  "benchmark_directory": "/home/plebeiandev/Documents/pandasVpolars/revision_code/benchmarks/legalization",
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "POLARS_MAX_THREADS": "1"
+  },
+  "seed": 0,
+  "planned_runs": 300,
+  "schedule": [
+    {
+      "block": 1,
+      "workload": "tetris",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 2,
+      "workload": "abacus",
+      "design": "adaptec1_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 3,
+      "workload": "abacus",
+      "design": "adaptec1_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 4,
+      "workload": "fbm",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 5,
+      "workload": "abacus",
+      "design": "newblue4_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 6,
+      "workload": "tetris",
+      "design": "adaptec3_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 7,
+      "workload": "abacus",
+      "design": "adaptec4_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 8,
+      "workload": "fbm",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 9,
+      "workload": "fbm",
+      "design": "adaptec4_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 10,
+      "workload": "tetris",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 11,
+      "workload": "tetris",
+      "design": "newblue4_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 12,
+      "workload": "fbm",
+      "design": "adaptec2_replace_global",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 13,
+      "workload": "tetris",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 14,
+      "workload": "fbm",
+      "design": "newblue4_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 15,
+      "workload": "tetris",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 16,
+      "workload": "fbm",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 17,
+      "workload": "fbm",
+      "design": "adaptec1_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 18,
+      "workload": "abacus",
+      "design": "adaptec2_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 19,
+      "workload": "tetris",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 20,
+      "workload": "fbm",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 21,
+      "workload": "fbm",
+      "design": "adaptec3_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 22,
+      "workload": "fbm",
+      "design": "adaptec3_replace_global",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 23,
+      "workload": "fbm",
+      "design": "adaptec3_replace_global",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 24,
+      "workload": "tetris",
+      "design": "adaptec2_replace_global",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 25,
+      "workload": "abacus",
+      "design": "adaptec1_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 26,
+      "workload": "tetris",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 27,
+      "workload": "abacus",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 28,
+      "workload": "abacus",
+      "design": "newblue4_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 29,
+      "workload": "tetris",
+      "design": "adaptec1_replace_global",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 30,
+      "workload": "tetris",
+      "design": "adaptec4_replace_global",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 31,
+      "workload": "abacus",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 32,
+      "workload": "tetris",
+      "design": "newblue4_replace_global",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 33,
+      "workload": "tetris",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 34,
+      "workload": "abacus",
+      "design": "newblue4_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 35,
+      "workload": "abacus",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 36,
+      "workload": "fbm",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 37,
+      "workload": "fbm",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 38,
+      "workload": "fbm",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 39,
+      "workload": "abacus",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 40,
+      "workload": "abacus",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 41,
+      "workload": "tetris",
+      "design": "adaptec4_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 42,
+      "workload": "fbm",
+      "design": "adaptec3_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 43,
+      "workload": "fbm",
+      "design": "newblue4_replace_global",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 44,
+      "workload": "fbm",
+      "design": "adaptec2_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 45,
+      "workload": "tetris",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 46,
+      "workload": "tetris",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 47,
+      "workload": "abacus",
+      "design": "adaptec3_replace_global",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 48,
+      "workload": "abacus",
+      "design": "adaptec2_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 49,
+      "workload": "tetris",
+      "design": "adaptec2_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 50,
+      "workload": "fbm",
+      "design": "adaptec2_replace_global",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 51,
+      "workload": "tetris",
+      "design": "newblue4_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 52,
+      "workload": "tetris",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 53,
+      "workload": "tetris",
+      "design": "adaptec2_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 54,
+      "workload": "tetris",
+      "design": "adaptec1_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 55,
+      "workload": "fbm",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 56,
+      "workload": "tetris",
+      "design": "adaptec4_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 57,
+      "workload": "abacus",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 58,
+      "workload": "tetris",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 59,
+      "workload": "tetris",
+      "design": "adaptec1_replace_global",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 60,
+      "workload": "fbm",
+      "design": "adaptec1_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 61,
+      "workload": "abacus",
+      "design": "adaptec1_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 62,
+      "workload": "fbm",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 63,
+      "workload": "abacus",
+      "design": "adaptec4_replace_global",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 64,
+      "workload": "abacus",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 65,
+      "workload": "abacus",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 66,
+      "workload": "abacus",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 67,
+      "workload": "tetris",
+      "design": "newblue4_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 68,
+      "workload": "fbm",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 69,
+      "workload": "fbm",
+      "design": "adaptec4_replace_global",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 70,
+      "workload": "tetris",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 71,
+      "workload": "abacus",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 72,
+      "workload": "fbm",
+      "design": "adaptec4_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 73,
+      "workload": "abacus",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 74,
+      "workload": "abacus",
+      "design": "newblue4_replace_global",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 75,
+      "workload": "fbm",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 76,
+      "workload": "tetris",
+      "design": "adaptec4_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 77,
+      "workload": "fbm",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 78,
+      "workload": "fbm",
+      "design": "adaptec2_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 79,
+      "workload": "tetris",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 80,
+      "workload": "tetris",
+      "design": "adaptec3_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 81,
+      "workload": "abacus",
+      "design": "adaptec3_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 82,
+      "workload": "abacus",
+      "design": "adaptec4_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 83,
+      "workload": "fbm",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 84,
+      "workload": "fbm",
+      "design": "newblue4_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 85,
+      "workload": "fbm",
+      "design": "newblue4_replace_global",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 86,
+      "workload": "abacus",
+      "design": "adaptec2_replace_global",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 87,
+      "workload": "abacus",
+      "design": "adaptec4_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 88,
+      "workload": "fbm",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 89,
+      "workload": "tetris",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 90,
+      "workload": "tetris",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 91,
+      "workload": "fbm",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 92,
+      "workload": "fbm",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 93,
+      "workload": "tetris",
+      "design": "adaptec2_replace_global",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 94,
+      "workload": "fbm",
+      "design": "adaptec1_replace_global",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 95,
+      "workload": "tetris",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 96,
+      "workload": "abacus",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 97,
+      "workload": "tetris",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 98,
+      "workload": "tetris",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 99,
+      "workload": "abacus",
+      "design": "adaptec3_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 100,
+      "workload": "fbm",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 101,
+      "workload": "tetris",
+      "design": "adaptec1_replace_global",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 102,
+      "workload": "abacus",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 103,
+      "workload": "abacus",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 104,
+      "workload": "fbm",
+      "design": "adaptec1_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 105,
+      "workload": "abacus",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 106,
+      "workload": "abacus",
+      "design": "adaptec1_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 107,
+      "workload": "abacus",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 108,
+      "workload": "tetris",
+      "design": "adaptec3_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 109,
+      "workload": "tetris",
+      "design": "adaptec1_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 110,
+      "workload": "fbm",
+      "design": "adaptec4_replace_global",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 111,
+      "workload": "fbm",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 112,
+      "workload": "tetris",
+      "design": "adaptec2_replace_global",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 113,
+      "workload": "tetris",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 114,
+      "workload": "fbm",
+      "design": "newblue4_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 115,
+      "workload": "fbm",
+      "design": "adaptec3_replace_global",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 116,
+      "workload": "abacus",
+      "design": "adaptec2_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 117,
+      "workload": "abacus",
+      "design": "adaptec3_replace_global",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 118,
+      "workload": "abacus",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 119,
+      "workload": "tetris",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 120,
+      "workload": "fbm",
+      "design": "adaptec4_replace_global",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 121,
+      "workload": "abacus",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 122,
+      "workload": "abacus",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 123,
+      "workload": "tetris",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 124,
+      "workload": "fbm",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 125,
+      "workload": "tetris",
+      "design": "newblue4_replace_global",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 126,
+      "workload": "tetris",
+      "design": "adaptec3_replace_global",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 127,
+      "workload": "abacus",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 128,
+      "workload": "fbm",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 129,
+      "workload": "abacus",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 130,
+      "workload": "tetris",
+      "design": "adaptec4_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 131,
+      "workload": "tetris",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 132,
+      "workload": "abacus",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 133,
+      "workload": "tetris",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 134,
+      "workload": "abacus",
+      "design": "adaptec3_replace_global",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 135,
+      "workload": "tetris",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 136,
+      "workload": "fbm",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 137,
+      "workload": "abacus",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 138,
+      "workload": "tetris",
+      "design": "ibm14_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 139,
+      "workload": "fbm",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 140,
+      "workload": "abacus",
+      "design": "adaptec2_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 141,
+      "workload": "abacus",
+      "design": "ibm18_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 142,
+      "workload": "fbm",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 143,
+      "workload": "abacus",
+      "design": "ibm06_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 144,
+      "workload": "fbm",
+      "design": "adaptec1_replace_global",
+      "repetition": 4,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 145,
+      "workload": "fbm",
+      "design": "ibm01_mpl6_placed",
+      "repetition": 5,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 146,
+      "workload": "fbm",
+      "design": "ibm10_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 147,
+      "workload": "abacus",
+      "design": "adaptec4_replace_global",
+      "repetition": 2,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 148,
+      "workload": "tetris",
+      "design": "adaptec3_replace_global",
+      "repetition": 1,
+      "order": [
+        "array",
+        "list"
+      ]
+    },
+    {
+      "block": 149,
+      "workload": "fbm",
+      "design": "adaptec2_replace_global",
+      "repetition": 3,
+      "order": [
+        "list",
+        "array"
+      ]
+    },
+    {
+      "block": 150,
+      "workload": "abacus",
+      "design": "newblue4_replace_global",
+      "repetition": 4,
+      "order": [
+        "array",
+        "list"
+      ]
+    }
+  ]
+}

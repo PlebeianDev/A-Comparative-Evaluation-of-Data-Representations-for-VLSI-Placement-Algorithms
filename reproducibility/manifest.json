@@ -1,0 +1,84 @@
+{
+  "source_root": "data",
+  "sources": {
+    "replace": [
+      {
+        "raw": "replace/replace_raw_20261007_173836_948198.csv",
+        "raw_sha256": "07a8c8efad86f49377d76ede7fc839ab773658aa92888f44690e1b42ac60866d",
+        "environment": "replace/replace_environment_20261007_173836_948198.json",
+        "environment_sha256": "3c74c4c318708596ab5575a09bd0d2ee0f7ff8e804a2dc69bcb4e2c6323cd070"
+      },
+      {
+        "raw": "replace/replace_raw_20261007_192943_245684.csv",
+        "raw_sha256": "d2a0a2d1e14b584cc66565ae02ee5e2dad797877b4ecb0628b9a57501ceed809",
+        "environment": "replace/replace_environment_20261007_192943_245684.json",
+        "environment_sha256": "bc87cef34f2dac134dd674c900c986842ad0c81c3fd1303e761cec4dd0fe0e3d"
+      },
+      {
+        "raw": "replace/replace_raw_20261007_202206_579590.csv",
+        "raw_sha256": "860a97d5aac4e12c057944d87a5ae788120104301c3309eb9cdb737af5d3f6af",
+        "environment": "replace/replace_environment_20261007_202206_579590.json",
+        "environment_sha256": "2eb51a66602a831ec972ac1ee0eadefb9f21d415b087eef70f6fcdc5c3700f0b"
+      },
+      {
+        "raw": "replace/replace_raw_20261007_212431_263685.csv",
+        "raw_sha256": "4fbe8295ed77effcf7033464cb854a32c1034b71c6dcada8613483386bf325d3",
+        "environment": "replace/replace_environment_20261007_212431_263685.json",
+        "environment_sha256": "1ead8d9f0a222fc1d64c65694c2309f192410291dc23db920f09f9a7c6edb833"
+      },
+      {
+        "raw": "replace/replace_raw_20261008_083740_209376.csv",
+        "raw_sha256": "013707d0f323715e8d677ab4b5a24494e1fa192ee575c8023204ac5174d03474",
+        "environment": "replace/replace_environment_20261008_083740_209376.json",
+        "environment_sha256": "e34aa16395aea7ac8d6bad50f9c02431ecdda7142313610f80d13a5d67bf1cec"
+      },
+      {
+        "raw": "replace/replace_raw_20261008_140319_426402.csv",
+        "raw_sha256": "01f21acec7790fe789342ec985472b806fe1454d761fce9e77f5ecf596d7912f",
+        "environment": "replace/replace_environment_20261008_140319_426402.json",
+        "environment_sha256": "f80e0d7318ab846a7774365c66acd29e3347a38d1724d047ca98cc1a2d616762"
+      },
+      {
+        "raw": "replace/replace_raw_20261008_153039_547123.csv",
+        "raw_sha256": "ae29d6aeaf841277f8b962b0950649d9a01bfbe2aef99f3f0522258d86916bb2",
+        "environment": "replace/replace_environment_20261008_153039_547123.json",
+        "environment_sha256": "994b8d5060df561353f6d3e6327aa753980549dfbaa1ba4a019e743911de83cb"
+      },
+      {
+        "raw": "replace/replace_raw_20261008_163549_283072.csv",
+        "raw_sha256": "a31e4b3c26231fd98791d4781edb645a801444a26ca2681795a2cfe83a877432",
+        "environment": "replace/replace_environment_20261008_163549_283072.json",
+        "environment_sha256": "9b1f4caf53a76287c0461cd20122a581bde68f687d28658d8f02c0fccd33d181"
+      }
+    ],
+    "tetris": [
+      {
+        "raw": "tetris/tetris_raw_20261008_182655_473398.csv",
+        "raw_sha256": "d0f73865b7df5cc12507c2c4385f85816a7c9dc378c9138bea6f57ec4f274ec5",
+        "environment": "tetris/tetris_environment_20261008_182655_473398.json",
+        "environment_sha256": "f4e206b688f60cb9b491e6410f20d12c228a8532c004ec6bde00e05353ff382e"
+      }
+    ],
+    "abacus": [
+      {
+        "raw": "abacus/abacus_raw_20261009_144103_824394.csv",
+        "raw_sha256": "beaaeef00f7eb1ce40259183707ee4ebbee7b790966a1c44d191013f809e3380",
+        "environment": "abacus/abacus_environment_20261009_144103_824394.json",
+        "environment_sha256": "a548babee144efaf331bc7e8fcaa5603e2ea1727fc8bbc4b99270b350266b00f"
+      }
+    ],
+    "fbm": [
+      {
+        "raw": "fbm/fbm_raw_20261009_173330_281898.csv",
+        "raw_sha256": "085a87f45fa8e442a84efa13ec90930b3dbe4d405aa18c61ec4336cb13d62409",
+        "environment": "fbm/fbm_environment_20261009_173330_281898.json",
+        "environment_sha256": "553ab82ff2a2620a1cd8f20f5cbfd29d3bad3991e512fd67875641b5a9e10e29"
+      }
+    ]
+  },
+  "notes": {
+    "runtime": "algorithm_phase_total_wall_s is the sum of construction, preprocessing, explicit conversion, kernel, and write-back. It excludes cold implementation-module import time contained in the recorded algorithm_total_wall_s.",
+    "memory": "incremental_algorithm_peak_rss_bytes is the algorithm-phase cumulative peak RSS minus the pre-parse process baseline. It is process-level high-water memory, not phase-exclusive allocation.",
+    "conversion": "Legalizer conversion counts include five input fields for shared and hybrid DataFrame paths and three normalized output fields for shared and independent DataFrame paths. Estimated volume is logical field size, not proven copied memory."
+  }
+}

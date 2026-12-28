@@ -1,0 +1,98 @@
+{
+  "build_wall_s": 3.41089827899998,
+  "translate_command": [
+    "/home/plebeiandev/Documents/pandasVpolars/.pvp_venv/bin/python",
+    "-m",
+    "cython",
+    "-3",
+    "-o",
+    "/tmp/compiled-tetris-4fswsfjp/_compiled_tetris_core.c",
+    "/tmp/compiled-tetris-4fswsfjp/_compiled_tetris_core.py"
+  ],
+  "compile_command": [
+    "gcc",
+    "-shared",
+    "-O3",
+    "-fPIC",
+    "-I",
+    "/home/plebeiandev/Documents/pandasVpolars/revision_code/.build/cython/usr/include/python3.14",
+    "-I",
+    "/usr/include/python3.14",
+    "/tmp/compiled-tetris-4fswsfjp/_compiled_tetris_core.c",
+    "-o",
+    "/tmp/compiled-tetris-4fswsfjp/_compiled_tetris_core.cpython-314-x86_64-linux-gnu.so"
+  ],
+  "source_sha256": "f151db6642f2924f00d81b5edde956b25ce54c438c00a1db89090306a1f21795",
+  "command": [
+    "revision_code/compiled_tetris.py"
+  ],
+  "python": "3.14.10 (main, Nov  9 2026, 00:00:00) [GCC 16.2.1 20261029 (Red Hat 16.2.1-3)]",
+  "platform": "Linux-7.3.8-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "cython": "3.3.2",
+  "numpy": "2.5.3",
+  "cpu": 14,
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "POLARS_MAX_THREADS": "1"
+  },
+  "seed": 0,
+  "planned_runs": 12,
+  "schedule": [
+    {
+      "block": 1,
+      "design": "adaptec1_replace_global",
+      "repetition": 2,
+      "order": [
+        "cython",
+        "python"
+      ]
+    },
+    {
+      "block": 2,
+      "design": "ibm06_mpl6_placed",
+      "repetition": 3,
+      "order": [
+        "cython",
+        "python"
+      ]
+    },
+    {
+      "block": 3,
+      "design": "ibm06_mpl6_placed",
+      "repetition": 2,
+      "order": [
+        "python",
+        "cython"
+      ]
+    },
+    {
+      "block": 4,
+      "design": "ibm06_mpl6_placed",
+      "repetition": 1,
+      "order": [
+        "cython",
+        "python"
+      ]
+    },
+    {
+      "block": 5,
+      "design": "adaptec1_replace_global",
+      "repetition": 3,
+      "order": [
+        "python",
+        "cython"
+      ]
+    },
+    {
+      "block": 6,
+      "design": "adaptec1_replace_global",
+      "repetition": 1,
+      "order": [
+        "python",
+        "cython"
+      ]
+    }
+  ]
+}

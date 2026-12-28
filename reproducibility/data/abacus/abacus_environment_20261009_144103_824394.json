@@ -1,0 +1,58 @@
+{
+  "run_id": "20261009_144103_824394",
+  "created_at": "2026-10-09T14:41:03.839708+03:00",
+  "designs": [
+    "adaptec1_replace_global",
+    "adaptec2_replace_global",
+    "adaptec3_replace_global",
+    "adaptec4_replace_global",
+    "ibm01_mpl6_placed",
+    "ibm06_mpl6_placed",
+    "ibm10_mpl6_placed",
+    "ibm14_mpl6_placed",
+    "ibm18_mpl6_placed",
+    "newblue4_replace_global"
+  ],
+  "repetitions": 5,
+  "implementations": {
+    "shared_numpy": "shared_numpy",
+    "shared_pandas_numpy": "shared_pandas_numpy",
+    "shared_polars_numpy": "shared_polars_numpy",
+    "independent_numpy": "independent_numpy",
+    "independent_pandas": "independent_pandas",
+    "independent_polars": "independent_polars",
+    "hybrid_pandas_numpy": "hybrid_pandas_numpy",
+    "hybrid_polars_numpy": "hybrid_polars_numpy"
+  },
+  "schedule": "randomized consecutive flow/configuration blocks",
+  "random_seed": 0,
+  "benchmark_cpu": 14,
+  "suite_warmup": true,
+  "system_state_at_start": {
+    "cpu_frequency_khz": 3834543,
+    "cpu_governor": "performance",
+    "cpu_energy_preference": "performance",
+    "load_average_1m": 0.4150390625,
+    "cpu_temperature_celsius": 42.0
+  },
+  "write_placements": true,
+  "command": [
+    "experiments/src/abacus/benchmark.py"
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "POLARS_MAX_THREADS": "1"
+  },
+  "python": "3.14.8 (main, Oct  1 2026, 00:00:00) [GCC 16.2.1 20260819 (Red Hat 16.2.1-2)]",
+  "platform": "Linux-7.2.8-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "cpu_model": "AMD Ryzen 7 5825U with Radeon Graphics",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "polars": "1.44.2",
+    "pyarrow": "25.0.1",
+    "scipy": "1.18.1"
+  }
+}
