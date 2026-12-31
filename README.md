@@ -76,8 +76,11 @@ each workload.
 
 ## Citation
 
-If you use this code or its experimental design, please cite the accompanying
-paper. The final bibliographic entry and DOI will be added after publication.
+If you use this code or its experimental design, please cite:
+
+Kranas, G. K., Kariotis, K., Loukopoulos, T., and Dadaliaris, A. N. (2027).
+[A Comparative Evaluation of Data Representations for VLSI Placement Algorithms](https://www.mdpi.com/2079-9292/16/1/223).
+*Electronics*, 16(1), 223. https://doi.org/10.3390/electronics0004783006
 
 ## License
 
